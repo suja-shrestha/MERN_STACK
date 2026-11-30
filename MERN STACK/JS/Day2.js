@@ -73,7 +73,7 @@ Display all five values in the console.*/
 const studentForm = document.getElementById("studentForm");
 
 studentForm.addEventListener("submit", (e) => {
-
+//Helps prevent reload after submit button is clicked
   e.preventDefault();
 
   const name = document.getElementById("name").value;
