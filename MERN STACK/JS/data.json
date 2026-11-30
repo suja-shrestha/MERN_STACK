@@ -1,0 +1,128 @@
+[
+    {
+        "order_id": 101,
+        "customer": "Ram Sharma",
+        "city": "Kathmandu",
+        "product": "Laptop",
+        "quantity": 2,
+        "price": 55000.0,
+        "total_amount": 110000.0
+    },
+    {
+        "order_id": 102,
+        "customer": "Sita Thapa",
+        "city": "Pokhara",
+        "product": "Mouse",
+        "quantity": 3,
+        "price": 500.0,
+        "total_amount": 1500.0
+    },
+    {
+        "order_id": 103,
+        "customer": "Unknown",
+        "city": "Lalitpur",
+        "product": "Keyboard",
+        "quantity": 1,
+        "price": 1500.0,
+        "total_amount": 1500.0
+    },
+    {
+        "order_id": 104,
+        "customer": "Hari",
+        "city": "Kathmandu",
+        "product": "Monitor",
+        "quantity": null,
+        "price": 12000.0,
+        "total_amount": null
+    },
+    {
+        "order_id": 105,
+        "customer": "Anita",
+        "city": "Butwal",
+        "product": "Laptop",
+        "quantity": null,
+        "price": 55000.0,
+        "total_amount": null
+    },
+    {
+        "order_id": 106,
+        "customer": "Ramesh",
+        "city": "Pokhara",
+        "product": "Mouse",
+        "quantity": 4,
+        "price": 500.0,
+        "total_amount": 2000.0
+    },
+    {
+        "order_id": 107,
+        "customer": "Gita",
+        "city": "Chitwan",
+        "product": "Keyboard",
+        "quantity": 2,
+        "price": 1500.0,
+        "total_amount": 3000.0
+    },
+    {
+        "order_id": 108,
+        "customer": "Suman",
+        "city": "Kathmandu",
+        "product": "Monitor",
+        "quantity": 2,
+        "price": 12000.0,
+        "total_amount": 24000.0
+    },
+    {
+        "order_id": 109,
+        "customer": "Unknown",
+        "city": "Unknown",
+        "product": "Laptop",
+        "quantity": 1,
+        "price": 55000.0,
+        "total_amount": 55000.0
+    },
+    {
+        "order_id": 110,
+        "customer": "Bikash",
+        "city": "Kathmandu",
+        "product": "Mouse",
+        "quantity": null,
+        "price": 500.0,
+        "total_amount": null
+    },
+    {
+        "order_id": 111,
+        "customer": "Nisha",
+        "city": "Lalitpur",
+        "product": "Keyboard",
+        "quantity": 3,
+        "price": null,
+        "total_amount": null
+    },
+    {
+        "order_id": 112,
+        "customer": "Sabin",
+        "city": "Pokhara",
+        "product": "Monitor",
+        "quantity": 1,
+        "price": null,
+        "total_amount": null
+    },
+    {
+        "order_id": 113,
+        "customer": "Manisha",
+        "city": "Kathmandu",
+        "product": "Laptop",
+        "quantity": 2,
+        "price": 55000.0,
+        "total_amount": 110000.0
+    },
+    {
+        "order_id": 114,
+        "customer": "Aayush",
+        "city": "Bhaktapur",
+        "product": "Mouse",
+        "quantity": 5,
+        "price": 500.0,
+        "total_amount": 2500.0
+    }
+]
